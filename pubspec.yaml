@@ -1,0 +1,41 @@
+name: gamesreg
+description: A new Flutter project for game registration.
+publish_to: 'none' # This ensures it's not published to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.1.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase packages
+  firebase_core: ^2.30.0
+  firebase_auth: ^4.17.8
+  cloud_firestore: ^4.17.2  # ✅ Firestore for saving registration
+  google_sign_in: ^6.1.5
+  google_fonts: ^6.0.0
+
+  # Required for Firebase Auth on Web
+  js: ^0.6.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/background1.jpg
+    - assets/images/background2.jpg
+    - assets/images/background3.jpeg
+    - assets/images/girlavatar.jpg
+    - assets/images/background4.jpg
+    - assets/images/google_logo.jpg
+    - assets/images/background5.jpg
+    - assets/images/background6.jpg
+    - assets/images/background7.jpg
